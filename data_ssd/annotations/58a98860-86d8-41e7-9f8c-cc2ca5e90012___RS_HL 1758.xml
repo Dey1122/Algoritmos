@@ -1,0 +1,18 @@
+<annotation>
+    <folder>images</folder>
+    <filename>58a98860-86d8-41e7-9f8c-cc2ca5e90012___RS_HL 1758.JPG</filename>
+    <size>
+        <width>256</width>
+        <height>256</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Potato___healthy</name>
+        <bndbox>
+            <xmin>30</xmin>
+            <ymin>11</ymin>
+            <xmax>246</xmax>
+            <ymax>249</ymax>
+        </bndbox>
+    </object>
+</annotation>

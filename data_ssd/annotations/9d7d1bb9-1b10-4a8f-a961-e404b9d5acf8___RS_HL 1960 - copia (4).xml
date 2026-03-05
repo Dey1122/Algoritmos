@@ -1,0 +1,18 @@
+<annotation>
+    <folder>images</folder>
+    <filename>9d7d1bb9-1b10-4a8f-a961-e404b9d5acf8___RS_HL 1960 - copia (4).JPG</filename>
+    <size>
+        <width>256</width>
+        <height>256</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Potato___healthy</name>
+        <bndbox>
+            <xmin>13</xmin>
+            <ymin>0</ymin>
+            <xmax>254</xmax>
+            <ymax>255</ymax>
+        </bndbox>
+    </object>
+</annotation>

@@ -1,0 +1,18 @@
+<annotation>
+    <folder>images</folder>
+    <filename>dcf61d08-eda8-41c1-9293-43895d68b426___RS_LB 4372.JPG</filename>
+    <size>
+        <width>256</width>
+        <height>256</height>
+        <depth>3</depth>
+    </size>
+    <object>
+        <name>Potato___Late_blight</name>
+        <bndbox>
+            <xmin>22</xmin>
+            <ymin>32</ymin>
+            <xmax>219</xmax>
+            <ymax>256</ymax>
+        </bndbox>
+    </object>
+</annotation>
